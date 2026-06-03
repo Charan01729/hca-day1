@@ -1,17 +1,6 @@
 ﻿using Bogus;
 using Newtonsoft.Json;
 
-//var patient = new
-//{
-//    Id = 1001,
-//    Name = "A. Sharma",
-//    Active = true
-//};
-
-//string json = JsonConvert.SerializeObject(patient, Formatting.Indented);
-
-//Console.WriteLine(json);
-
 namespace PatientConsole;
 
 // Model representing a patient in our healthcare system
@@ -42,7 +31,7 @@ internal class Program
 
             // Generate a random age between 18 and 90
             .RuleFor(p => p.Age,
-                f => f.Random.Number(18, 90))
+                f => f.Random.Number(18, 100))
 
             // Generate a realistic city name
             .RuleFor(p => p.City,
