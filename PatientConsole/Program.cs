@@ -34,7 +34,7 @@ internal class Program
 
             // Generate a random PatientId between 1000 and 9999
             .RuleFor(p => p.PatientId,
-                f => f.Random.Number(1000, 9999))
+                f => f.Random.Number(1000, 4999))
 
             // Generate a realistic full name
             .RuleFor(p => p.Name,
